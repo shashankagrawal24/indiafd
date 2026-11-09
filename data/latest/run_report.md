@@ -1,16 +1,16 @@
-# FD rates run - 2026-11-02
+# FD rates run - 2026-11-09
 
 - Banks in seed list: **58**
 - Banks with a retail FD page to try: **49**
-- Banks with rates collected: **24** (49.0% of eligible)
-- Rate rows published: **2135**
+- Banks with rates collected: **23** (46.9% of eligible)
+- Rate rows published: **2101**
 
 ## Coverage by category
 
 | Category | Collected | Eligible |
 | --- | ---: | ---: |
 | Foreign Bank | 3 | 6 |
-| Private Sector Bank | 12 | 21 |
+| Private Sector Bank | 11 | 21 |
 | Public Sector Bank | 6 | 12 |
 | Small Finance Bank | 3 | 10 |
 
@@ -26,6 +26,7 @@ Open each link in a normal browser and read the rate off the page. These are not
 | Indian Bank | `parse_failed` | HTTP 404 | [open](https://indianbank.bank.in/en/interest-rates-for-domestic-term-deposits) |
 | Punjab and Sind Bank | `blocked` | challenge page detected (cloudflare) | [open](https://www.punjabandsind.bank.in/content/interestdom) |
 | Punjab National Bank | `blocked` | challenge page detected (cloudflare) | [open](https://pnb.bank.in/Interest-Rates-Deposit.html) |
+| Federal Bank Ltd | `blocked` | challenge page detected (radware) | [open](https://www.federal.bank.in/deposit-rate) |
 | ICICI Bank Ltd | `blocked` | robots.txt disallows this path | [open](https://www.icici.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates) |
 | IDBI Bank Ltd | `parse_failed` | ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certifica | [open](https://www.idbi.bank.in/interest-rates.aspx) |
 | Jammu and Kashmir Bank Ltd | `parse_failed` | ConnectTimeout: timed out | [open](https://jkb.bank.in/interest-rates) |
@@ -48,8 +49,8 @@ Call log: | [open](https://www.yes.bank.in/rates-and-charges) |
 | Equitas Small Finance Bank Ltd | `blocked` | HTTP 503 (bot wall or WAF) | [open](https://equitas.bank.in/personal-banking/save/fixed-deposits/) |
 | ESAF Small Finance Bank Ltd | `blocked` | HTTP 403 (bot wall or WAF) | [open](https://www.esaf.bank.in/interest-rate/) |
 | Shivalik Small Finance Bank Ltd | `url_missing` | Domain resolves but returned 503 throughout this check. Confirm the rate page path when the site is up | _no URL in seed list_ |
-| Suryoday Small Finance Bank Ltd | `parse_failed` | ConnectError: [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1016) | [open](https://suryoday.bank.in/rate-of-interest/) |
-| Unity Small Finance Bank Ltd | `blocked` | HTTP 403 (bot wall or WAF) | [open](https://unity.bank.in/personal-banking/deposits/fixed-deposit) |
+| Suryoday Small Finance Bank Ltd | `parse_failed` | ConnectError: [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1018) | [open](https://suryoday.bank.in/rate-of-interest/) |
+| Unity Small Finance Bank Ltd | `parse_failed` | page fetched but no rate table recognised - check the snapshot and add a per-bank parser | [open](https://unity.bank.in/personal-banking/deposits/fixed-deposit) |
 | Utkarsh Small Finance Bank Ltd | `parse_failed` | page fetched but no rate table recognised - check the snapshot and add a per-bank parser | [open](https://www.utkarsh.bank.in/personal/term-deposits/fixed-deposits) |
 
 ## No retail FD product
