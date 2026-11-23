@@ -1,9 +1,9 @@
-# FD rates run - 2026-11-16
+# FD rates run - 2026-11-23
 
 - Banks in seed list: **58**
 - Banks with a retail FD page to try: **49**
 - Banks with rates collected: **23** (46.9% of eligible)
-- Rate rows published: **2116**
+- Rate rows published: **2089**
 
 ## Coverage by category
 
@@ -27,8 +27,8 @@ Open each link in a normal browser and read the rate off the page. These are not
 | Indian Overseas Bank | `parse_failed` | HTTP 404 | [open](https://www.iob.bank.in/en/retail-deposit-interest-rates-domestic-nro-and-nre) |
 | Punjab and Sind Bank | `blocked` | challenge page detected (cloudflare) | [open](https://www.punjabandsind.bank.in/content/interestdom) |
 | Punjab National Bank | `blocked` | challenge page detected (cloudflare) | [open](https://pnb.bank.in/Interest-Rates-Deposit.html) |
+| City Union Bank Ltd | `parse_failed` | ConnectTimeout: timed out | [open](https://www.cityunionbank.com/deposit-interest-rate) |
 | ICICI Bank Ltd | `blocked` | robots.txt disallows this path | [open](https://www.icici.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates) |
-| IDBI Bank Ltd | `parse_failed` | ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certifica | [open](https://www.idbi.bank.in/interest-rates.aspx) |
 | Jammu and Kashmir Bank Ltd | `parse_failed` | ConnectTimeout: timed out | [open](https://jkb.bank.in/interest-rates) |
 | Karur Vysya Bank Ltd | `parse_failed` | page fetched but no rate table recognised - check the snapshot and add a per-bank parser | [open](https://www.kvb.bank.in/interest-rates-charges-quick-glance/) |
 | Kotak Mahindra Bank Ltd | `blocked` | challenge page detected (cloudflare) | [open](https://www.kotak.bank.in/en/rates/interest-rates.html) |
