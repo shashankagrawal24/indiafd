@@ -1,9 +1,9 @@
-# FD rates run - 2026-11-23
+# FD rates run - 2026-11-30
 
 - Banks in seed list: **58**
 - Banks with a retail FD page to try: **49**
 - Banks with rates collected: **23** (46.9% of eligible)
-- Rate rows published: **2089**
+- Rate rows published: **2213**
 
 ## Coverage by category
 
@@ -42,7 +42,7 @@ Call log: | [open](https://www.yes.bank.in/rates-and-charges) |
 | Doha Bank Q.P.S.C. | `url_missing` | No .bank.in domain registered and dohabank.co.in did not resolve during this check. Confirm current India site | _no URL in seed list_ |
 | KEB Hana Bank | `url_missing` | Single branch India operation. No .bank.in domain and no India retail site resolving | _no URL in seed list_ |
 | Kookmin Bank | `url_missing` | Single branch India operation, corporate focused. No India retail rate page found | _no URL in seed list_ |
-| SBM Bank India Ltd | `blocked` | challenge page detected (cloudflare) | [open](https://www.sbm.bank.in/personal-banking/deposits/fixed-deposit/fixed-deposit-interest-rates) |
+| SBM Bank India Ltd | `blocked` | robots.txt disallows this path | [open](https://www.sbm.bank.in/personal-banking/deposits/fixed-deposit/fixed-deposit-interest-rates) |
 | Woori Bank | `url_missing` | Domain live but no public FD rate page located. Likely corporate focused India branches | _no URL in seed list_ |
 | AU Small Finance Bank Ltd | `blocked` | hub page unavailable (robots.txt disallows this path); used seed URL; robots.txt disallows this path | [open](https://www.au.bank.in/notice-board/notice-board-folder-4/Interest-Rate-for-Domestic-NRE-NRO-Retail-FD-Rates.pdf) |
 | Capital Small Finance Bank Ltd | `parse_failed` | ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certifica | [open](https://www.capital.bank.in/interest-rates/callable-domestic-term-deposit) |
