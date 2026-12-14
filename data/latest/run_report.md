@@ -1,9 +1,9 @@
-# FD rates run - 2026-12-07
+# FD rates run - 2026-12-14
 
 - Banks in seed list: **58**
 - Banks with a retail FD page to try: **49**
 - Banks with rates collected: **23** (46.9% of eligible)
-- Rate rows published: **2029**
+- Rate rows published: **2065**
 
 ## Coverage by category
 
@@ -30,7 +30,7 @@ Open each link in a normal browser and read the rate off the page. These are not
 | City Union Bank Ltd | `parse_failed` | ConnectTimeout: timed out | [open](https://www.cityunionbank.com/deposit-interest-rate) |
 | ICICI Bank Ltd | `blocked` | robots.txt disallows this path | [open](https://www.icici.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates) |
 | Jammu and Kashmir Bank Ltd | `parse_failed` | ConnectTimeout: timed out | [open](https://jkb.bank.in/interest-rates) |
-| Karur Vysya Bank Ltd | `parse_failed` | page fetched but no rate table recognised - check the snapshot and add a per-bank parser | [open](https://www.kvb.bank.in/interest-rates-charges-quick-glance/) |
+| Karur Vysya Bank Ltd | `blocked` | HTTP 403 (bot wall or WAF) | [open](https://www.kvb.bank.in/interest-rates-charges-quick-glance/) |
 | Kotak Mahindra Bank Ltd | `blocked` | challenge page detected (cloudflare) | [open](https://www.kotak.bank.in/en/rates/interest-rates.html) |
 | Nainital Bank Ltd | `parse_failed` | page fetched but no rate table recognised - check the snapshot and add a per-bank parser | [open](https://www.nainitalbank.bank.in/english/interest_rate.aspx) |
 | RBL Bank Ltd | `blocked` | challenge page detected (cloudflare) | [open](https://www.rbl.bank.in/interest-rates?tab=fixed-deposit) |
