@@ -1,9 +1,9 @@
-# FD rates run - 2026-12-14
+# FD rates run - 2026-12-21
 
 - Banks in seed list: **58**
 - Banks with a retail FD page to try: **49**
 - Banks with rates collected: **23** (46.9% of eligible)
-- Rate rows published: **2065**
+- Rate rows published: **2071**
 
 ## Coverage by category
 
@@ -20,7 +20,7 @@ Open each link in a normal browser and read the rate off the page. These are not
 
 | Bank | Status | Why | Link |
 | --- | --- | --- | --- |
-| Bank of Baroda | `parse_failed` | page fetched but no rate table recognised - check the snapshot and add a per-bank parser | [open](https://bankofbaroda.bank.in/interest-rate-and-service-charges/deposits-interest-rates) |
+| Bank of Baroda | `parse_failed` | ConnectTimeout: timed out | [open](https://bankofbaroda.bank.in/interest-rate-and-service-charges/deposits-interest-rates) |
 | Bank of India | `blocked` | HTTP 403 (bot wall or WAF) | [open](https://bankofindia.bank.in/interest-rate-on-deposit) |
 | Canara Bank | `parse_failed` | page fetched but no rate table recognised - check the snapshot and add a per-bank parser | [open](https://www.canarabank.bank.in/pages/deposit-interest-rates) |
 | Indian Bank | `parse_failed` | HTTP 404 | [open](https://indianbank.bank.in/en/interest-rates-for-domestic-term-deposits) |
